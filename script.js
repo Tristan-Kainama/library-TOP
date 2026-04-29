@@ -1,11 +1,13 @@
 const myLibrary = [];
 
-function Book(title, author, pages, isRead, id) {
-    this.title = title;
-    this.author = author;
-    this.pages = pages;
-    this.isRead = isRead;
-    this.id = id;
+class Book {
+    constructor(title, author, pages, isRead, id){
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+        this.isRead = isRead;
+        this.id = id;
+    }
 }
 
 function addBookToLibrary(title, author, pages, isRead) {
